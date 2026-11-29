@@ -2,7 +2,7 @@
 
 #include <cstdint>
 #include <atomic>
-
+#include <XInput.h>
 LARGE_INTEGER freq;
 
 constexpr size_t RING_BUFFER_SIZE = 256;
