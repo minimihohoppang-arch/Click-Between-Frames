@@ -229,7 +229,8 @@ class $modify(PlayLayer) {
 	bool init(GJGameLevel* level, bool dontCreateObjects) {
 		#ifdef GEODE_IS_WINDOWS
 		if (linuxNative) updateKeybinds(); // update keybinds when you enter a level (for linux)
-		#endifbool result = PlayLayer::init(level, dontCreateObjects);
+		#endif
+		bool result = PlayLayer::init(level, dontCreateObjects);
 		if (!softToggle) {
 			this->m_clickBetweenSteps = false;
 			this->m_clickOnSteps = false;
